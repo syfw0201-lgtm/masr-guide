@@ -1,0 +1,1838 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل مصر | Masr Guide — دليلك الشامل</title>
+<meta name="description" content="دليل مصر: منصة معلوماتية عربية تقدّم أدلة ومقالات في الوظائف، التعليم، التكنولوجيا، الخدمات الحكومية، والاقتصاد — ومكتبة أغانٍ بروابط رسمية.">
+<meta name="theme-color" content="#101B35">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="دليل مصر | Masr Guide">
+<meta property="og:title" content="دليل مصر | Masr Guide">
+<meta property="og:description" content="دليلك الشامل للوظائف والتعليم والتكنولوجيا والخدمات الحكومية والموسيقى.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%23101B35'/><path d='M8 20 L14 12 L38 10 L40 18 L34 22 L36 34 L24 38 L14 34 L10 28 Z' fill='%232563EB'/><circle cx='24' cy='22' r='2.5' fill='%2338BDF8'/><path d='M24 26 V32' stroke='%2338BDF8' stroke-width='2.5' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { navy:'#101B35', brand:{ blue:'#2563EB', light:'#38BDF8' } },
+    fontFamily: { cairo:['Cairo','Tajawal','system-ui','sans-serif'] }
+  }}
+};
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { font-family:'Cairo','Tajawal',system-ui,sans-serif; background:#F8FAFC; color:#0F172A; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  ::selection { background:#38BDF8; color:#101B35; }
+  ::-webkit-scrollbar { width:10px; height:10px; }
+  ::-webkit-scrollbar-track { background:#f1f5f9; }
+  ::-webkit-scrollbar-thumb { background:#cbd5e1; border-radius:999px; }
+  ::-webkit-scrollbar-thumb:hover { background:#94a3b8; }
+
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.revealed { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity:1 !important; transform:none !important; transition:none !important; } html { scroll-behavior:auto; } }
+
+  .nav-link { position:relative; }
+  .nav-link::after { content:''; position:absolute; inset-inline-start:12px; inset-inline-end:12px; bottom:6px; height:2px; background:linear-gradient(90deg,#2563EB,#38BDF8); border-radius:999px; transform:scaleX(0); transform-origin:right; transition:transform .3s ease; }
+  .nav-link:hover::after, .nav-link.active::after { transform:scaleX(1); }
+
+  .hero-bg { background: radial-gradient(1200px 500px at 80% -10%, rgba(56,189,248,.25), transparent 60%), radial-gradient(900px 500px at 10% 10%, rgba(37,99,235,.28), transparent 60%), linear-gradient(180deg,#0B1428 0%,#101B35 100%); }
+  .hero-grid { background-image: linear-gradient(to right, rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.045) 1px, transparent 1px); background-size:42px 42px; mask-image:radial-gradient(ellipse at center, black 40%, transparent 78%); -webkit-mask-image:radial-gradient(ellipse at center, black 40%, transparent 78%); }
+
+  .line-clamp-1 { display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; }
+  .line-clamp-2 { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .line-clamp-3 { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+
+  .prose-ar { color:#334155; font-size:1.0625rem; line-height:1.95; }
+  .prose-ar > * + * { margin-top:1.1rem; }
+  .prose-ar h2 { font-size:1.5rem; font-weight:800; color:#101B35; margin-top:2.25rem; padding-top:1.25rem; border-top:1px solid #E2E8F0; line-height:1.5; scroll-margin-top:96px; }
+  .prose-ar h2:first-child { border-top:0; padding-top:0; margin-top:0; }
+  .prose-ar h3 { font-size:1.2rem; font-weight:700; color:#101B35; margin-top:1.5rem; }
+  .prose-ar p { margin:0; }
+  .prose-ar ul, .prose-ar ol { padding-inline-start:1.5rem; }
+  .prose-ar ul { list-style:disc; }
+  .prose-ar ol { list-style:decimal; }
+  .prose-ar li { margin-bottom:.5rem; line-height:1.85; }
+  .prose-ar li::marker { color:#2563EB; }
+  .prose-ar a { color:#2563EB; text-decoration:underline; text-underline-offset:3px; }
+  .prose-ar a:hover { color:#1d4ed8; }
+  .prose-ar strong { color:#101B35; font-weight:700; }
+  .prose-ar blockquote { border-inline-start:4px solid #2563EB; background:#EFF6FF; padding:1rem 1.25rem; border-radius:.75rem; color:#1e3a8a; }
+  .prose-ar table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  .prose-ar th, .prose-ar td { border:1px solid #E2E8F0; padding:.6rem .8rem; text-align:right; }
+  .prose-ar th { background:#F8FAFC; color:#101B35; font-weight:700; }
+
+  .toc a { transition: color .2s, background .2s, padding-inline-start .2s; }
+  .toc a:hover, .toc a.active { color:#2563EB; background:#EFF6FF; padding-inline-start:1rem; }
+
+  .ad-slot { display:flex; align-items:center; justify-content:center; min-height:90px; border:1px dashed #CBD5E1; border-radius:12px; background:repeating-linear-gradient(45deg,#F8FAFC,#F8FAFC 10px,#F1F5F9 10px,#F1F5F9 20px); color:#94A3B8; font-size:.8rem; font-weight:600; padding:1rem; text-align:center; }
+
+  #mobileMenu { max-height:0; overflow:hidden; transition:max-height .35s ease; }
+  #mobileMenu.open { max-height:900px; }
+
+  .progress-bar { position:fixed; top:0; right:0; height:3px; background:linear-gradient(90deg,#2563EB,#38BDF8); z-index:60; width:0; transition:width .1s linear; }
+
+  .spinner { display:inline-block; width:48px; height:48px; border:4px solid #E2E8F0; border-top-color:#2563EB; border-radius:50%; animation:spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .skeleton { background: linear-gradient(90deg,#F1F5F9 0%,#E2E8F0 50%,#F1F5F9 100%); background-size:200% 100%; animation: skel 1.4s ease-in-out infinite; border-radius: .75rem; }
+  @keyframes skel { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+  .song-cover { background-size:cover; background-position:center; background-color:#1e293b; }
+
+  .field-label { display:block; font-size:.875rem; font-weight:700; color:#334155; margin-bottom:.4rem; }
+  .field-input { width:100%; padding:.65rem 1rem; border:1px solid #CBD5E1; border-radius:.6rem; background:#fff; color:#0F172A; font-size:.95rem; }
+  .field-input:focus { outline:none; border-color:#2563EB; box-shadow:0 0 0 3px rgba(37,99,235,.15); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; padding:.65rem 1.25rem; font-weight:700; border-radius:.6rem; transition:all .2s; cursor:pointer; border:0; font-size:.95rem; }
+  .btn-primary { background:#2563EB; color:#fff; }
+  .btn-primary:hover { background:#1d4ed8; }
+  .btn-secondary { background:#F1F5F9; color:#334155; }
+  .btn-secondary:hover { background:#E2E8F0; }
+
+  @media print { header, footer, .no-print, .ad-slot { display:none !important; } body { background:#fff; } }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+<header id="siteHeader"></header>
+<main id="app" class="min-h-[60vh]"></main>
+<footer id="siteFooter"></footer>
+
+<noscript>
+  <div style="padding:2rem; text-align:center; background:#FEF3C7; color:#92400E; border-bottom:1px solid #FDE68A;">
+    ⚠️ هذا الموقع يحتاج JavaScript للعمل. الرجاء تفعيله في متصفحك.
+  </div>
+</noscript>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+window.MASR_SUPABASE = window.supabase.createClient(
+  'https://yszvovxthsuizpfxhlhs.supabase.co',
+  'sb_publishable_L1CO-h9xIy6SA6Z0BvPB1g_RJrVkGDr'
+);
+</script>
+<script>
+(function () {
+  'use strict';
+
+  const db = window.MASR_SUPABASE;
+
+  /* ═══════════════════════════════════════════
+     STATE */
+  let remoteArticles = [], remoteCategories = [], remoteAuthors = [], remotePages = [];
+  let remoteSongs = [], remoteMusicArtists = [], remoteMusicAlbums = [], remoteMusicSettings = {};
+  let contentLoaded = false;
+  let contentError = null;
+  let musicLoadError = null;
+
+  const getArticles = () => remoteArticles;
+  const getCategories = () => remoteCategories;
+  const getSongs = () => remoteSongs;
+
+  /* ═══════════════════════════════════════════
+     MUSIC CATEGORIES */
+  const MUSIC_CATS = {
+    egyptian: { slug:'egyptian', name:'مصري',    icon:'🇪🇬', color:'#DC2626', gradient:'from-red-500 via-red-600 to-red-800' },
+    arabic:   { slug:'arabic',   name:'عربي',    icon:'🌍', color:'#059669', gradient:'from-emerald-500 via-emerald-600 to-emerald-800' },
+    gulf:     { slug:'gulf',     name:'خليجي',   icon:'🏜️', color:'#D97706', gradient:'from-amber-500 via-amber-600 to-amber-800' },
+    classic:  { slug:'classic',  name:'كلاسيكي', icon:'🎻', color:'#7C3AED', gradient:'from-purple-500 via-purple-600 to-purple-800' },
+    other:    { slug:'other',    name:'أخرى',    icon:'🎵', color:'#64748B', gradient:'from-slate-500 via-slate-600 to-slate-800' }
+  };
+  const MUSIC_CATS_LIST = Object.values(MUSIC_CATS);
+  function musicCatOf(slug) {
+    return MUSIC_CATS[slug] || { slug:slug||'other', name:slug||'أخرى', icon:'🎵', color:'#64748B', gradient:'from-slate-500 via-slate-600 to-slate-800' };
+  }
+
+  /* ═══════════════════════════════════════════
+     HELPERS */
+  const ESC = (s) => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  function fmtDate(iso) { if (!iso) return ''; const d = new Date(iso); if (isNaN(d)) return iso; return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; }
+  function readTime(html) { const t = String(html||'').replace(/<[^>]+>/g,' '); const w = t.trim().split(/\s+/).filter(Boolean).length; return Math.max(1, Math.round(w/200)); }
+  function normAr(s) {
+    return String(s||'').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ة/g,'ه').replace(/ـ/g,'').toLowerCase().trim();
+  }
+  function numFmt(n) { try { return Number(n||0).toLocaleString('ar-EG'); } catch(_) { return String(n||0); } }
+  function safeUrl(u) {
+    const s = String(u||'').trim();
+    if (!s) return '';
+    if (/^https?:\/\//i.test(s)) return s;
+    return '';
+  }
+  function escAttr(s) { return String(s||'').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+  function youtubeId(url) {
+    const s = safeUrl(url);
+    if (!s) return null;
+    const m = s.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+    return m ? m[1] : null;
+  }
+  function isAudioUrl(url) {
+    const s = safeUrl(url).toLowerCase();
+    return /\.(mp3|wav|ogg|m4a|aac|flac)(\?.*)?$/.test(s);
+  }
+
+  function catOf(slug) { return getCategories().find(c => c.slug === slug) || { slug:'', name:'', icon:'📄', color:'#64748B', gradient:'from-slate-500 to-slate-700', desc:'' }; }
+  function artBySlug(slug) { return getArticles().find(a => a.slug === slug) || null; }
+  function artsInCat(slug) { return getArticles().filter(a => a.category === slug); }
+  function latest(n)  { return getArticles().slice().sort((a,b)=> new Date(b.date||0)-new Date(a.date||0)).slice(0, n||9999); }
+  function popular(n) { return getArticles().slice().sort((a,b)=> (b.views||0)-(a.views||0)).slice(0, n||9999); }
+  function featuredA(n) { return getArticles().filter(a => a.featured).slice(0, n||9999); }
+
+  function songBySlug(slug) { return getSongs().find(s => s.slug === slug) || null; }
+  function getSongArtistMeta(name) { return remoteMusicArtists.find(a => a.name === name) || null; }
+  function getSongAlbumMeta(title) { return remoteMusicAlbums.find(a => a.title === title) || null; }
+
+  /* ═══════════════════════════════════════════
+     MUSIC SETTINGS */
+  function getDownloadGateSettings() {
+    const raw = remoteMusicSettings && remoteMusicSettings.download_gate;
+    const def = { enabled:false, ads_enabled:false, wait_seconds:15 };
+    if (!raw || typeof raw !== 'object') return def;
+    return {
+      enabled: raw.enabled === true,
+      ads_enabled: raw.ads_enabled === true,
+      wait_seconds: Math.max(3, Math.min(120, Number(raw.wait_seconds) || 15))
+    };
+  }
+  function getAdsSettings() {
+    const raw = remoteMusicSettings && remoteMusicSettings.ads;
+    const def = { enabled:false, adsense_client:'', slots:{} };
+    if (!raw || typeof raw !== 'object') return def;
+    return {
+      enabled: raw.enabled === true,
+      adsense_client: String(raw.adsense_client||''),
+      slots: raw.slots && typeof raw.slots === 'object' ? raw.slots : {}
+    };
+  }
+  let adsLoaded = false;
+  function ensureAdsenseLoaded() {
+    const cfg = getAdsSettings();
+    if (!cfg.enabled || !cfg.adsense_client || adsLoaded) return;
+    adsLoaded = true;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(cfg.adsense_client);
+    s.crossOrigin = 'anonymous';
+    document.head.appendChild(s);
+  }
+  function renderAdSlot(position) {
+    const cfg = getAdsSettings();
+    const slotId = cfg.slots && cfg.slots[position];
+    if (!cfg.enabled || !cfg.adsense_client || !slotId) return '';
+    ensureAdsenseLoaded();
+    setTimeout(() => { try { (window.adsbygoogle=window.adsbygoogle||[]).push({}); } catch(_){} }, 60);
+    return `<div class="mb-6">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="${escAttr(cfg.adsense_client)}" data-ad-slot="${escAttr(slotId)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>`;
+  }
+
+  /* ═══════════════════════════════════════════
+     SEARCH SCORING */
+  function scoreSongs(songs, rawQuery) {
+    const q = normAr(rawQuery);
+    if (!q) return songs.slice();
+    const toks = q.split(/\s+/).filter(Boolean);
+    return songs.map(s => {
+      const nt  = normAr(s.title),     nte = normAr(s.title_en);
+      const na  = normAr(s.artist),    nae = normAr(s.artist_en);
+      const nal = normAr(s.album),     nale = normAr(s.album_en);
+      const ngen = normAr(s.genre),    ncat = normAr(s.category);
+      let score = 0;
+      toks.forEach(t => {
+        if (nt === t) score += 100;
+        else if (nt.startsWith(t)) score += 55;
+        else if (nt.includes(t)) score += 35;
+        if (nte === t) score += 80;
+        else if (nte.includes(t)) score += 25;
+        if (na === t) score += 45;
+        else if (na.includes(t)) score += 18;
+        if (nae.includes(t)) score += 15;
+        if (nal.includes(t) || nale.includes(t)) score += 12;
+        if (ngen && ngen.includes(t)) score += 6;
+        if (ncat.includes(t)) score += 4;
+      });
+      return { ...s, _score: score };
+    }).filter(x => x._score > 0).sort((a,b) => b._score - a._score || (b.views||0) - (a.views||0));
+  }
+
+  async function fetchSongsPage(query, filters, page, pageSize) {
+    page = page || 0; pageSize = pageSize || 24;
+    const from = page * pageSize;
+    const to = from + pageSize - 1;
+    filters = filters || {};
+
+    const applyFilters = (q) => {
+      let out = q.eq('status', 'published');
+      if (filters.category) out = out.eq('category', filters.category);
+      if (filters.artist)   out = out.ilike('artist', `%${filters.artist}%`);
+      if (filters.album)    out = out.ilike('album', `%${filters.album}%`);
+      if (filters.album_id) out = out.eq('album_id', filters.album_id);
+      if (filters.featured) out = out.eq('featured', true);
+      if (filters.era === 'modern')  out = out.gte('release_date', '2015-01-01');
+      if (filters.era === 'classic') out = out.lt('release_date', '2015-01-01');
+      return out;
+    };
+
+    const applySearch = (q, withSearchText) => {
+      if (!query) return q;
+      const safe = query.replace(/[%_\\]/g, '\\$&');
+      const parts = [
+        `title.ilike.%${safe}%`,
+        `title_en.ilike.%${safe}%`,
+        `artist.ilike.%${safe}%`,
+        `artist_en.ilike.%${safe}%`,
+        `album.ilike.%${safe}%`,
+        `album_en.ilike.%${safe}%`
+      ];
+      if (withSearchText) {
+        const nq = normAr(query).replace(/[%_\\]/g, '\\$&');
+        if (nq) parts.push(`search_text.ilike.%${nq}%`);
+      }
+      return q.or(parts.join(','));
+    };
+
+    const runQuery = async (withSearchText) => {
+      let q = db.from('songs').select('*', { count: 'exact' });
+      q = applyFilters(q);
+      q = applySearch(q, withSearchText);
+      q = q.order('views', { ascending:false, nullsFirst:false })
+           .order('created_at', { ascending:false, nullsFirst:false })
+           .range(from, to);
+      return await q;
+    };
+
+    let res = await runQuery(true);
+
+    if (res.error && query && /search_text|column .* does not exist/i.test(res.error.message||'')) {
+      res = await runQuery(false);
+    }
+
+    if (res.error) throw res.error;
+
+    const data = res.data || [];
+    const ranked = query ? scoreSongs(data, query) : data;
+    const total = typeof res.count === 'number' ? res.count : data.length;
+    return { songs: ranked, total, hasMore: data.length === pageSize, rawCount: data.length };
+  }
+
+  async function fetchSuggestions(prefix, limit) {
+    const p = String(prefix||'').trim();
+    if (!p) return [];
+    const safe = p.replace(/[%_\\]/g, '\\$&');
+    const { data, error } = await db.from('songs')
+      .select('slug,title,artist,cover_url')
+      .eq('status', 'published')
+      .or(`title.ilike.%${safe}%,artist.ilike.%${safe}%,title_en.ilike.%${safe}%,artist_en.ilike.%${safe}%`)
+      .order('views', { ascending:false, nullsFirst:false })
+      .limit(limit || 8);
+    if (error) return [];
+    return data || [];
+  }
+
+  async function fetchFeaturedSongs(limit) {
+    const { data, error } = await db.from('songs')
+      .select('*').eq('status','published').eq('featured', true)
+      .order('views', { ascending:false, nullsFirst:false })
+      .limit(limit || 8);
+    if (error) return [];
+    return data || [];
+  }
+
+  async function fetchSongBySlug(slug) {
+    const { data, error } = await db.from('songs')
+      .select('*').eq('slug', slug).eq('status','published').maybeSingle();
+    if (error) throw error;
+    return data;
+  }
+
+  /* ═══════════════════════════════════════════
+     DATA LOADING */
+  async function loadArticleData() {
+    const [catsRes, authorsRes, articlesRes, pagesRes] = await Promise.all([
+      db.from('categories').select('*').order('name'),
+      db.from('authors').select('*').order('name'),
+      db.from('articles').select('*, categories(slug,name), authors(name)').eq('status','published').order('published_at',{ascending:false}),
+      db.from('site_pages').select('*').eq('is_published',true)
+    ]);
+    for (const r of [catsRes, authorsRes, articlesRes, pagesRes]) if (r.error) throw r.error;
+
+    remoteCategories = (catsRes.data || []).map(c => ({...c, desc:c.description || ''}));
+    remoteAuthors = authorsRes.data || [];
+    remoteArticles = (articlesRes.data || []).map(a => ({
+      id:a.id, slug:a.slug, title:a.title, excerpt:a.excerpt || '', content:a.content || '',
+      category:a.categories?.slug || '', author:a.authors?.name || '', authorId:a.author_id,
+      date:(a.published_at || a.created_at || '').slice(0,10), updated:(a.updated_at || '').slice(0,10),
+      featured:!!a.featured, views:Number(a.views || 0), seoTitle:a.seo_title || '', seoDesc:a.seo_description || '',
+      imageType:a.featured_image ? 'url' : null, imageValue:a.featured_image || ''
+    }));
+    remotePages = pagesRes.data || [];
+  }
+
+  async function loadMusicData() {
+    musicLoadError = null;
+    try {
+      const [songsRes, artistsRes, albumsRes, settingsRes] = await Promise.all([
+        db.from('songs').select('*').eq('status','published')
+          .order('views',{ascending:false, nullsFirst:false})
+          .limit(500),
+        db.from('artists').select('*').limit(300),
+        db.from('albums').select('*').limit(300),
+        db.from('music_settings').select('*')
+      ]);
+      if (!songsRes.error)   remoteSongs         = songsRes.data || [];
+      else musicLoadError = songsRes.error;
+      if (!artistsRes.error) remoteMusicArtists  = artistsRes.data || [];
+      if (!albumsRes.error)  remoteMusicAlbums   = albumsRes.data || [];
+      if (!settingsRes.error && settingsRes.data) {
+        remoteMusicSettings = Object.fromEntries((settingsRes.data || []).map(s => [s.key, s.value]));
+      }
+    } catch (err) {
+      musicLoadError = err;
+      console.warn('[Music load]', err);
+    }
+  }
+
+  /* ═══════════════════════════════════════════
+     ARTICLE SEARCH */
+  function searchArticles(q, catSlug) {
+    const nq = normAr(q);
+    let list = getArticles();
+    if (catSlug) list = list.filter(a => a.category === catSlug);
+    if (!nq) return list;
+    const toks = nq.split(/\s+/).filter(Boolean);
+    return list.map(a => {
+      const hay = normAr([a.title,a.excerpt,a.content,a.author,catOf(a.category).name].join(' '));
+      let score = 0;
+      toks.forEach(t => {
+        if (normAr(a.title).includes(t)) score += 10;
+        if (normAr(a.excerpt).includes(t)) score += 4;
+        if (hay.includes(t)) score += 1;
+      });
+      return { a, score };
+    }).filter(x => x.score > 0).sort((x,y) => y.score - x.score).map(x => x.a);
+  }
+
+  /* ═══════════════════════════════════════════
+     ROUTER */
+  function parseHash() {
+    const hash = location.hash.slice(1) || '/';
+    const qi = hash.indexOf('?');
+    const path = qi === -1 ? hash : hash.slice(0, qi);
+    const queryStr = qi === -1 ? '' : hash.slice(qi+1);
+    const parts = path.split('/').filter(Boolean);
+    return { path, parts, query: new URLSearchParams(queryStr) };
+  }
+  function go(hash) { if (location.hash === '#'+hash) route(); else location.hash = '#'+hash; }
+
+  function route() {
+    const { parts, query } = parseHash();
+    const app = document.getElementById('app');
+    app.innerHTML = '';
+    window.scrollTo(0, 0);
+
+    if (!contentLoaded) return renderLoadingOrError(app, contentError);
+
+    document.title = 'دليل مصر | Masr Guide — دليلك الشامل';
+    document.querySelectorAll('script[data-dynamic-schema]').forEach(el => el.remove());
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', 'دليل مصر: منصة معلوماتية عربية تقدّم أدلة ومقالات في الوظائف، التعليم، التكنولوجيا، الخدمات الحكومية، والاقتصاد — ومكتبة أغانٍ بروابط رسمية.');
+
+    if (parts.length === 0) return renderHome(app);
+    const head = parts[0];
+
+    if (head === 'articles') return renderArticles(app);
+    if (head === 'category' && parts[1]) return renderCategory(app, parts[1]);
+    if (head === 'article' && parts[1]) return renderArticle(app, parts[1]);
+    if (head === 'search') return renderSearch(app, query.get('q')||'');
+    if (head === 'about') return renderStatic(app, 'about');
+    if (head === 'contact') return renderStatic(app, 'contact');
+    if (head === 'privacy') return renderStatic(app, 'privacy');
+    if (head === 'terms') return renderStatic(app, 'terms');
+    if (head === 'admin') { location.href = 'admin.html'; return; }
+
+    if (head === 'music') {
+      if (!parts[1]) return renderMusicHub(app);
+      if (parts[1] === 'search') return renderMusicSearch(app, query);
+      if (parts[1] === 'category' && parts[2]) return renderMusicCategory(app, parts[2]);
+      if (parts[1] === 'artist' && parts[2]) return renderMusicArtist(app, parts[2]);
+      if (parts[1] === 'album' && parts[2]) return renderMusicAlbum(app, parts[2]);
+      return renderNotFound(app);
+    }
+    if (head === 'song' && parts[1]) return renderSongPage(app, parts[1]);
+    if (head === 'download' && parts[1]) return renderDownloadGate(app, parts[1]);
+
+    return renderNotFound(app);
+  }
+
+  /* ═══════════════════════════════════════════
+     HEADER / FOOTER */
+  function renderHeader() {
+    const { parts } = parseHash();
+    const path = parts[0] || '';
+    const linkCls = (active) => `nav-link ${active?'active':''} px-3 py-2 text-sm font-bold text-slate-700 hover:text-blue-600 rounded-lg transition`;
+    const cats = getCategories();
+    document.getElementById('siteHeader').innerHTML = `
+      <div class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-center justify-between h-16 lg:h-20">
+            <a href="#/" class="flex items-center gap-2.5 shrink-0" aria-label="دليل مصر — الصفحة الرئيسية">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#101B35] shrink-0">
+                <svg viewBox="0 0 48 48" class="w-7 h-7" aria-hidden="true">
+                  <path d="M8 20 L14 12 L38 10 L40 18 L34 22 L36 34 L24 38 L14 34 L10 28 Z" fill="#2563EB"/>
+                  <circle cx="24" cy="22" r="2.5" fill="#38BDF8"/>
+                  <path d="M24 26 V32" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="flex flex-col leading-none">
+                <span class="text-lg font-black text-[#101B35]">دليل مصر</span>
+                <span class="text-[10px] font-semibold tracking-widest text-blue-600 uppercase">Masr Guide</span>
+              </span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-1" aria-label="التنقل الرئيسي">
+              <a href="#/" class="${linkCls(path==='')}">الرئيسية</a>
+              <a href="#/articles" class="${linkCls(path==='articles')}">المقالات</a>
+              <a href="#/music" class="${linkCls(path==='music')}">🎵 الموسيقى</a>
+              <div class="relative group">
+                <button class="nav-link px-3 py-2 text-sm font-bold text-slate-700 hover:text-blue-600 rounded-lg transition inline-flex items-center gap-1">
+                  التصنيفات
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="absolute top-full right-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                  <div class="w-64 bg-white rounded-xl shadow-xl border border-slate-100 p-2">
+                    ${cats.map(c => `<a href="#/category/${c.slug}" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-50 transition"><span class="text-xl">${c.icon}</span><span class="text-sm font-bold text-slate-800">${ESC(c.name)}</span></a>`).join('')}
+                  </div>
+                </div>
+              </div>
+              <a href="#/about" class="${linkCls(path==='about')}">من نحن</a>
+              <a href="#/contact" class="${linkCls(path==='contact')}">تواصل</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+              <a href="#/search" class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-700 transition" aria-label="بحث">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+              </a>
+              <button id="mobileMenuBtn" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 text-slate-700" aria-label="القائمة" aria-expanded="false">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="mobileMenu" class="lg:hidden">
+            <nav class="py-4 border-t border-slate-100 flex flex-col gap-1" aria-label="التنقل على الجوال">
+              <a href="#/" class="px-3 py-2.5 rounded-lg font-bold text-slate-800 hover:bg-slate-100">الرئيسية</a>
+              <a href="#/articles" class="px-3 py-2.5 rounded-lg font-bold text-slate-800 hover:bg-slate-100">المقالات</a>
+              <a href="#/music" class="px-3 py-2.5 rounded-lg font-bold text-purple-700 hover:bg-purple-50">🎵 تنزيل الأغاني</a>
+              ${cats.map(c => `<a href="#/category/${c.slug}" class="px-3 py-2.5 rounded-lg text-sm text-slate-600 hover:bg-slate-100">${c.icon} ${ESC(c.name)}</a>`).join('')}
+              <a href="#/about" class="px-3 py-2.5 rounded-lg font-bold text-slate-800 hover:bg-slate-100">من نحن</a>
+              <a href="#/contact" class="px-3 py-2.5 rounded-lg font-bold text-slate-800 hover:bg-slate-100">تواصل</a>
+              <a href="admin.html" class="px-3 py-2.5 rounded-lg text-xs text-slate-400 hover:bg-slate-100">دخول الإدارة</a>
+            </nav>
+          </div>
+        </div>
+      </div>`;
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (btn && menu) btn.addEventListener('click', () => {
+      const o = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(o));
+    });
+  }
+
+  function renderFooter() {
+    const cats = getCategories();
+    const year = new Date().getFullYear();
+    document.getElementById('siteFooter').innerHTML = `
+      <footer class="bg-[#101B35] text-slate-300 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <div>
+              <div class="flex items-center gap-2.5 mb-4">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/10">
+                  <svg viewBox="0 0 48 48" class="w-7 h-7" aria-hidden="true"><path d="M8 20 L14 12 L38 10 L40 18 L34 22 L36 34 L24 38 L14 34 L10 28 Z" fill="#38BDF8"/><circle cx="24" cy="22" r="2.5" fill="#2563EB"/><path d="M24 26 V32" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/></svg>
+                </span>
+                <div>
+                  <div class="text-white font-black text-lg">دليل مصر</div>
+                  <div class="text-[10px] tracking-widest text-sky-400 uppercase font-bold">Masr Guide</div>
+                </div>
+              </div>
+              <p class="text-sm leading-relaxed text-slate-400">منصة معلوماتية عربية تقدّم محتوى في الوظائف والتعليم والتكنولوجيا والخدمات الحكومية والاقتصاد، ومكتبة أغانٍ بروابط رسمية.</p>
+            </div>
+            <div>
+              <h4 class="text-white font-bold mb-4">الأقسام</h4>
+              <ul class="space-y-2.5 text-sm">
+                ${cats.map(c => `<li><a href="#/category/${c.slug}" class="hover:text-sky-400 transition">${ESC(c.name)}</a></li>`).join('')}
+                <li><a href="#/music" class="hover:text-purple-300 transition">🎵 تنزيل الأغاني</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-white font-bold mb-4">روابط سريعة</h4>
+              <ul class="space-y-2.5 text-sm">
+                <li><a href="#/articles" class="hover:text-sky-400 transition">جميع المقالات</a></li>
+                <li><a href="#/search" class="hover:text-sky-400 transition">البحث</a></li>
+                <li><a href="#/music/search" class="hover:text-sky-400 transition">البحث في الموسيقى</a></li>
+                <li><a href="#/about" class="hover:text-sky-400 transition">من نحن</a></li>
+                <li><a href="#/contact" class="hover:text-sky-400 transition">اتصل بنا</a></li>
+                <li><a href="admin.html" class="hover:text-sky-400 transition">دخول الإدارة</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-white font-bold mb-4">قانوني</h4>
+              <ul class="space-y-2.5 text-sm">
+                <li><a href="#/privacy" class="hover:text-sky-400 transition">سياسة الخصوصية</a></li>
+                <li><a href="#/terms" class="hover:text-sky-400 transition">شروط الاستخدام</a></li>
+              </ul>
+              <div class="mt-6 p-3 rounded-lg bg-white/5 border border-white/10 text-xs leading-relaxed text-slate-400">
+                <strong class="text-slate-200">تنبيه:</strong> المحتوى إرشادي. تحقّق دائمًا من المصادر الرسمية.
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© ${year} دليل مصر | Masr Guide — جميع الحقوق محفوظة.</p>
+            <p>صُنع بعناية للقارئ العربي 🇪🇬</p>
+          </div>
+        </div>
+      </footer>`;
+  }
+
+  /* ═══════════════════════════════════════════
+     SHARED */
+  function initReveal() {
+    if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('revealed')); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); } }), { threshold:.1, rootMargin:'0px 0px -30px 0px' });
+    document.querySelectorAll('.reveal:not(.revealed)').forEach(el => io.observe(el));
+  }
+  function initProgress() {
+    const bar = document.getElementById('progressBar');
+    if (!bar) return;
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const p = h > 0 ? (window.scrollY / h) * 100 : 0;
+      bar.style.width = p + '%';
+    }, { passive:true });
+  }
+
+  function articleCard(a) {
+    const c = catOf(a.category);
+    const hasImg = a.imageType && a.imageValue;
+    const coverStyle = hasImg ? `background-image:url('${escAttr(a.imageValue)}');background-size:cover;background-position:center;` : '';
+    const coverCls = hasImg ? '' : `bg-gradient-to-br ${c.gradient}`;
+    return `
+      <article class="reveal group bg-white rounded-2xl overflow-hidden border border-slate-200 hover:border-blue-300 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+        <a href="#/article/${encodeURIComponent(a.slug)}" class="block">
+          <div class="relative h-44 ${coverCls} flex items-center justify-center overflow-hidden" style="${coverStyle}">
+            ${!hasImg ? `<span class="text-5xl opacity-90 group-hover:scale-110 transition-transform duration-500">${c.icon}</span>` : ''}
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-xs font-bold" style="color:${c.color}">${ESC(c.name)}</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold leading-snug text-[#101B35] group-hover:text-blue-600 transition-colors line-clamp-2">${ESC(a.title)}</h3>
+            <p class="mt-2 text-sm text-slate-600 line-clamp-2">${ESC(a.excerpt)}</p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span class="font-semibold text-slate-700">${ESC(a.author)}</span>
+              <span>${fmtDate(a.date)} · ${readTime(a.content)} د</span>
+            </div>
+          </div>
+        </a>
+      </article>`;
+  }
+
+  function categoryCard(c) {
+    const count = artsInCat(c.slug).length;
+    return `
+      <a href="#/category/${c.slug}" class="reveal group relative block rounded-2xl overflow-hidden bg-gradient-to-br ${c.gradient} p-6 text-white shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 min-h-[180px]">
+        <div class="absolute -bottom-6 -left-6 text-[120px] opacity-20 group-hover:opacity-30 group-hover:scale-110 transition-all duration-500 select-none">${c.icon}</div>
+        <div class="relative">
+          <span class="text-3xl">${c.icon}</span>
+          <h3 class="mt-3 text-xl font-black leading-tight">${ESC(c.name)}</h3>
+          <p class="mt-2 text-sm text-white/85 line-clamp-2">${ESC(c.desc)}</p>
+          <div class="mt-4 flex items-center gap-2 text-xs font-bold text-white/90"><span>${count} مقال</span><span class="opacity-60">←</span></div>
+        </div>
+      </a>`;
+  }
+
+  function musicCard(s) {
+    const c = musicCatOf(s.category);
+    const coverStyle = s.cover_url ? `background-image:url('${escAttr(s.cover_url)}');` : '';
+    return `
+      <a href="#/song/${encodeURIComponent(s.slug)}"
+         class="reveal group bg-white rounded-2xl overflow-hidden border border-slate-200 hover:border-purple-300 hover:shadow-xl hover:-translate-y-1 transition-all">
+        <div class="relative aspect-square ${s.cover_url?'song-cover':`bg-gradient-to-br ${c.gradient}`} overflow-hidden" style="${coverStyle}">
+          ${!s.cover_url ? `<div class="absolute inset-0 flex items-center justify-center text-6xl opacity-80">${c.icon}</div>` : ''}
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-black/0"></div>
+          <div class="absolute top-3 right-3 px-2 py-1 rounded-full bg-white/95 text-xs font-bold" style="color:${c.color}">${c.icon} ${ESC(c.name)}</div>
+          ${s.featured ? `<div class="absolute top-3 left-3 px-2 py-1 rounded-full bg-amber-400 text-xs font-bold text-amber-900">⭐</div>` : ''}
+          <div class="absolute bottom-3 right-3 left-3">
+            <h3 class="text-white font-bold text-sm sm:text-base leading-tight line-clamp-1">${ESC(s.title)}</h3>
+            <p class="text-white/85 text-xs mt-1 line-clamp-1">${ESC(s.artist)}</p>
+          </div>
+        </div>
+        <div class="p-3 flex items-center justify-between text-xs text-slate-500">
+          <span class="line-clamp-1">${s.release_date ? fmtDate(s.release_date) : ''}</span>
+          <span>${numFmt(s.views)} ▶</span>
+        </div>
+      </a>`;
+  }
+
+  function musicSkeleton(n) {
+    n = n || 8;
+    let html = '';
+    for (let i=0; i<n; i++) {
+      html += `<div class="bg-white rounded-2xl overflow-hidden border border-slate-200">
+        <div class="skeleton aspect-square"></div>
+        <div class="p-3"><div class="skeleton h-3 w-3/4 mb-2"></div><div class="skeleton h-3 w-1/2"></div></div>
+      </div>`;
+    }
+    return html;
+  }
+
+  /* ═══════════════════════════════════════════
+     MUSIC SEARCH BAR */
+  function musicSearchBarHTML(initialQuery) {
+    const q = initialQuery || '';
+    return `
+      <div class="relative" id="musicSearchWrap">
+        <div class="flex items-center bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+          <svg class="w-5 h-5 ms-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+          <input type="search" id="musicSearchInput" value="${escAttr(q)}"
+                 placeholder="ابحث باسم الأغنية، الفنان، الألبوم..."
+                 class="flex-1 px-4 py-3.5 text-slate-800 placeholder-slate-400 bg-transparent focus:outline-none"
+                 autocomplete="off" aria-label="بحث الموسيقى">
+          <button type="button" id="musicSearchBtn" class="m-1.5 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold rounded-xl">بحث</button>
+        </div>
+        <div id="musicSuggest" class="hidden absolute z-40 top-full right-0 left-0 mt-2 bg-white rounded-xl shadow-2xl border border-slate-200 overflow-hidden max-h-96 overflow-y-auto"></div>
+      </div>`;
+  }
+
+  function bindMusicSearchBar() {
+    const wrap  = document.getElementById('musicSearchWrap');
+    const input = document.getElementById('musicSearchInput');
+    const btn   = document.getElementById('musicSearchBtn');
+    const sug   = document.getElementById('musicSuggest');
+    if (!wrap || !input || !btn || !sug) return;
+
+    let timer = null, lastReq = 0;
+    const cache = new Map();
+
+    const submit = () => {
+      const v = input.value.trim();
+      go('/music/search' + (v ? '?q=' + encodeURIComponent(v) : ''));
+      sug.classList.add('hidden');
+    };
+    btn.addEventListener('click', submit);
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); submit(); }
+      if (e.key === 'Escape') sug.classList.add('hidden');
+    });
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      const v = input.value.trim();
+      if (v.length < 1) { sug.classList.add('hidden'); return; }
+      timer = setTimeout(async () => {
+        const reqId = ++lastReq;
+        try {
+          let list;
+          if (cache.has(v)) list = cache.get(v);
+          else { list = await fetchSuggestions(v, 8); cache.set(v, list); }
+          if (reqId !== lastReq) return;
+          if (!list.length) { sug.classList.add('hidden'); return; }
+          sug.innerHTML = list.map(s => `
+            <a href="#/song/${encodeURIComponent(s.slug)}" class="flex items-center gap-3 px-3 py-2 hover:bg-slate-50 transition">
+              <div class="w-10 h-10 rounded-lg bg-slate-100 shrink-0 ${s.cover_url?'song-cover':''}" style="${s.cover_url?`background-image:url('${escAttr(s.cover_url)}')`:''}"></div>
+              <div class="min-w-0 flex-1">
+                <div class="text-sm font-bold text-slate-800 line-clamp-1">${ESC(s.title)}</div>
+                <div class="text-xs text-slate-500 line-clamp-1">${ESC(s.artist)}</div>
+              </div>
+            </a>`).join('');
+          sug.classList.remove('hidden');
+        } catch(_) { sug.classList.add('hidden'); }
+      }, 300);
+    });
+    document.addEventListener('click', e => {
+      if (wrap && !wrap.contains(e.target)) sug.classList.add('hidden');
+    });
+  }
+
+  /* ═══════════════════════════════════════════
+     LOADING / ERROR */
+  function renderLoadingOrError(app, err) {
+    if (err) {
+      app.innerHTML = `<div class="max-w-2xl mx-auto my-16 p-6 rounded-2xl border border-red-200 bg-red-50 text-red-900">
+        <h1 class="font-black text-xl mb-2">تعذر الاتصال بقاعدة البيانات</h1>
+        <p class="text-sm leading-7 mb-4">لم نتمكن من تحميل محتوى دليل مصر. تحقق من اتصالك بالإنترنت، أو أعد المحاولة لاحقًا.</p>
+        <pre class="text-xs bg-white p-3 rounded border border-red-100 overflow-auto" dir="ltr">${ESC(String(err.message || err))}</pre>
+        <button onclick="location.reload()" class="mt-4 px-4 py-2 bg-red-600 text-white rounded-lg font-bold">إعادة المحاولة</button>
+      </div>`;
+      return;
+    }
+    app.innerHTML = `<div class="flex items-center justify-center py-24"><div class="text-center">
+      <div class="spinner mb-4 mx-auto"></div>
+      <p class="text-slate-600 font-bold">جارٍ تحميل المحتوى...</p>
+    </div></div>`;
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: HOME */
+  function renderHome(app) {
+    const cats = getCategories();
+    const topSongs = getSongs().slice(0, 5);
+    app.innerHTML = `
+      <section class="hero-bg relative overflow-hidden">
+        <div class="hero-grid absolute inset-0"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-28">
+          <div class="max-w-3xl mx-auto text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-sky-300 text-xs font-bold mb-6 backdrop-blur">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+              منصة معلوماتية مصرية
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight mb-6">
+              دليلك الشامل<br><span class="bg-gradient-to-l from-sky-300 to-blue-400 bg-clip-text text-transparent">لكل ما تحتاجه في مصر</span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-9 max-w-2xl mx-auto">
+              أدلة ومقالات في الوظائف، التعليم، التكنولوجيا، الخدمات الحكومية، والاقتصاد — ومكتبة أغانٍ بروابط رسمية.
+            </p>
+            <form id="heroSearch" role="search" class="relative max-w-2xl mx-auto mb-8">
+              <div class="relative flex items-center bg-white rounded-2xl shadow-2xl shadow-blue-900/30 overflow-hidden">
+                <svg class="w-5 h-5 ms-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+                <input type="search" id="heroSearchInput" placeholder="ابحث عن مقال، وظيفة، خدمة..." class="flex-1 px-4 py-4 text-slate-800 placeholder-slate-400 bg-transparent focus:outline-none" aria-label="بحث">
+                <button type="submit" class="m-1.5 px-6 py-3 bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-bold rounded-xl transition">بحث</button>
+              </div>
+            </form>
+            <div class="flex flex-wrap justify-center gap-2">
+              <span class="text-xs text-slate-400 ml-2 mt-1.5">الأكثر بحثًا:</span>
+              ${['وظائف','تعليم','ذكاء اصطناعي','خدمات','ميزانية'].map(t => `<a href="#/search?q=${encodeURIComponent(t)}" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold text-white border border-white/15 transition">${t}</a>`).join('')}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      ${topSongs.length ? `
+      <section class="bg-gradient-to-br from-[#1A0B2E] via-[#101B35] to-[#1E3A8A] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="flex items-end justify-between mb-6">
+            <div>
+              <span class="text-xs font-black uppercase tracking-widest text-purple-400">🎵 جديد الموسيقى</span>
+              <h2 class="mt-1 text-3xl font-black text-white">أحدث الأغاني</h2>
+            </div>
+            <a href="#/music" class="text-sm font-bold text-purple-300 hover:text-purple-200">عرض الكل ←</a>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            ${topSongs.map(musicCard).join('')}
+          </div>
+        </div>
+      </section>` : ''}
+
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="flex items-end justify-between mb-8">
+          <div><span class="text-xs font-black uppercase tracking-widest text-blue-600">جديد</span><h2 class="mt-1 text-3xl sm:text-4xl font-black text-[#101B35]">أحدث المقالات</h2></div>
+          <a href="#/articles" class="text-sm font-bold text-blue-600 hover:text-blue-700">عرض الكل ←</a>
+        </div>
+        <div id="latestGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="text-center mb-10 max-w-2xl mx-auto">
+          <span class="text-xs font-black uppercase tracking-widest text-blue-600">استكشف</span>
+          <h2 class="mt-1 text-3xl sm:text-4xl font-black text-[#101B35]">التصنيفات الرئيسية</h2>
+        </div>
+        <div id="catsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </section>
+
+      <section class="bg-gradient-to-b from-slate-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <div class="mb-8"><span class="text-xs font-black uppercase tracking-widest text-emerald-600">⭐ مختارة</span><h2 class="mt-1 text-3xl sm:text-4xl font-black text-[#101B35]">أدلة مميزة</h2></div>
+          <div id="featuredGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </div>
+      </section>
+    `;
+
+    const latestEl = document.getElementById('latestGrid');
+    if (latestEl) latestEl.innerHTML = latest(6).map(articleCard).join('') || `<p class="text-slate-500 col-span-full text-center py-8">لا توجد مقالات منشورة بعد.</p>`;
+    const catsEl = document.getElementById('catsGrid');
+    if (catsEl) catsEl.innerHTML = cats.map(categoryCard).join('');
+    const featEl = document.getElementById('featuredGrid');
+    if (featEl) featEl.innerHTML = featuredA(2).map(a => {
+      const c = catOf(a.category);
+      return `<a href="#/article/${encodeURIComponent(a.slug)}" class="reveal group relative overflow-hidden rounded-2xl bg-gradient-to-br ${c.gradient} p-8 text-white min-h-[280px] flex flex-col justify-end hover:shadow-2xl transition">
+        <div class="absolute top-6 left-6 text-7xl opacity-30 group-hover:scale-110 group-hover:opacity-50 transition-all duration-500">${c.icon}</div>
+        <span class="text-xs font-bold text-white/80 mb-2">${ESC(c.name)}</span>
+        <h3 class="text-2xl font-black leading-tight mb-2">${ESC(a.title)}</h3>
+        <p class="text-sm text-white/85 line-clamp-2">${ESC(a.excerpt)}</p>
+        <span class="mt-4 inline-flex items-center gap-1 text-sm font-bold">اقرأ الدليل ←</span>
+      </a>`;
+    }).join('') || `<p class="text-slate-500 col-span-full text-center py-8">لا توجد أدلة مميزة بعد.</p>`;
+
+    const heroSearch = document.getElementById('heroSearch');
+    if (heroSearch) heroSearch.addEventListener('submit', e => {
+      e.preventDefault();
+      const q = document.getElementById('heroSearchInput').value.trim();
+      if (q) go('/search?q=' + encodeURIComponent(q));
+    });
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: ARTICLES LIST */
+  function renderArticles(app) {
+    const cats = getCategories();
+    const { query } = parseHash();
+    const active = query.get('cat') || 'all';
+    const list = active === 'all' ? latest() : artsInCat(active);
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2"><li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li><li aria-hidden="true">/</li><li class="text-slate-800 font-bold">المقالات</li></ol>
+        </nav>
+        <header class="mb-8"><h1 class="text-4xl font-black text-[#101B35]">جميع المقالات</h1><p class="mt-2 text-slate-600">استعرض كل المحتوى أو صفِّه حسب التصنيف.</p></header>
+        <div id="filterBar" class="flex flex-wrap gap-2 mb-8"></div>
+        <div id="articleGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="emptyState" class="hidden text-center py-16"></div>
+      </div>`;
+    document.getElementById('filterBar').innerHTML = `
+      <a href="#/articles" class="px-4 py-2 rounded-full text-sm font-bold transition ${active==='all'?'bg-blue-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-blue-300'}">الكل</a>
+      ${cats.map(c => `<a href="#/articles?cat=${encodeURIComponent(c.slug)}" class="px-4 py-2 rounded-full text-sm font-bold transition ${active===c.slug?'bg-blue-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-blue-300'}">${c.icon} ${ESC(c.name)}</a>`).join('')}`;
+    const grid = document.getElementById('articleGrid');
+    const empty = document.getElementById('emptyState');
+    if (!list.length) {
+      grid.innerHTML = '';
+      empty.classList.remove('hidden');
+      empty.innerHTML = `<div class="text-6xl mb-4">📄</div><h3 class="text-xl font-black text-slate-800 mb-2">لا توجد مقالات في هذا التصنيف</h3><a href="#/articles" class="inline-block mt-4 px-5 py-2.5 bg-blue-600 text-white rounded-lg font-bold">عرض الكل</a>`;
+    } else {
+      grid.innerHTML = list.map(articleCard).join('');
+    }
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: ARTICLE CATEGORY */
+  function renderCategory(app, slug) {
+    const c = getCategories().find(x => x.slug === slug);
+    if (!c) return renderNotFound(app);
+    const list = artsInCat(slug);
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2"><li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li><li aria-hidden="true">/</li><li><a href="#/articles" class="hover:text-blue-600">المقالات</a></li><li aria-hidden="true">/</li><li class="text-slate-800 font-bold">${ESC(c.name)}</li></ol>
+        </nav>
+        <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br ${c.gradient} p-8 sm:p-12 text-white mb-8">
+          <div class="absolute -bottom-8 -left-8 text-[160px] opacity-20 select-none">${c.icon}</div>
+          <div class="relative">
+            <div class="text-4xl mb-3">${c.icon}</div>
+            <h1 class="text-3xl sm:text-4xl font-black mb-3">${ESC(c.name)}</h1>
+            <p class="text-white/90 max-w-2xl">${ESC(c.desc)}</p>
+            <div class="mt-4 text-sm font-bold text-white/80">${list.length} مقال</div>
+          </div>
+        </div>
+        ${list.length ? `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${list.map(articleCard).join('')}</div>`
+          : `<div class="text-center py-16"><div class="text-6xl mb-4">📄</div><h3 class="text-xl font-black text-slate-800 mb-2">لا توجد مقالات في هذا التصنيف بعد</h3><a href="#/articles" class="inline-block mt-4 px-5 py-2.5 bg-blue-600 text-white rounded-lg font-bold">تصفح جميع المقالات</a></div>`}
+      </div>`;
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: ARTICLE DETAIL */
+  function renderArticle(app, slug) {
+    const a = artBySlug(slug);
+    if (!a) return renderNotFound(app);
+    const c = catOf(a.category);
+    const pageUrl = location.origin + location.pathname + '#/article/' + encodeURIComponent(a.slug);
+
+    document.title = (a.seoTitle || a.title) + ' | دليل مصر';
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', a.seoDesc || a.excerpt);
+
+    const tmp = document.createElement('div');
+    tmp.innerHTML = a.content || '';
+    const h2s = tmp.querySelectorAll('h2');
+    const toc = [];
+    h2s.forEach((h, i) => { const id = 'sec-'+i; h.id = id; toc.push({ id, text: h.textContent.trim() }); });
+    const processedHTML = tmp.innerHTML;
+    const related = artsInCat(a.category).filter(x => x.slug !== a.slug).slice(0, 3);
+
+    const hasImg = a.imageType && a.imageValue;
+    const coverStyle = hasImg ? `background-image:url('${escAttr(a.imageValue)}');background-size:cover;background-position:center;` : '';
+    const coverCls = hasImg ? '' : `bg-gradient-to-br ${c.gradient}`;
+
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="#/category/${c.slug}" class="hover:text-blue-600">${ESC(c.name)}</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="text-slate-800 font-bold line-clamp-1">${ESC(a.title)}</li>
+          </ol>
+        </nav>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <article class="lg:col-span-8">
+            <div class="flex items-center gap-2 mb-3">
+              <a href="#/category/${c.slug}" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold" style="background:${c.color}1A;color:${c.color}">${c.icon} ${ESC(c.name)}</a>
+              <span class="text-xs text-slate-400">·</span>
+              <span class="text-xs text-slate-500">${readTime(a.content)} دقيقة قراءة</span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-[#101B35] leading-tight mb-5">${ESC(a.title)}</h1>
+            <p class="text-lg text-slate-600 leading-relaxed mb-6">${ESC(a.excerpt)}</p>
+            <div class="flex flex-wrap items-center gap-4 pb-5 mb-6 border-b border-slate-200">
+              <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-bold">${ESC((a.author||'?').charAt(0))}</div>
+                <div><div class="text-sm font-bold text-slate-800">${ESC(a.author)}</div><div class="text-xs text-slate-500">محرر</div></div>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-500">
+                <span>📅 نُشر: ${fmtDate(a.date)}</span>
+                ${a.updated ? `<span>🔄 آخر تحديث: ${fmtDate(a.updated)}</span>` : ''}
+              </div>
+            </div>
+            <div class="relative h-64 sm:h-80 rounded-2xl ${coverCls} flex items-center justify-center overflow-hidden mb-8" style="${coverStyle}">
+              ${!hasImg ? `<span class="text-8xl opacity-90">${c.icon}</span>` : ''}
+            </div>
+            <div class="flex items-center justify-between flex-wrap gap-3 mb-8 no-print">
+              <div class="text-sm font-bold text-slate-700">شارك:</div>
+              <div class="flex gap-2 flex-wrap">
+                <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#1877F2] text-white" aria-label="فيسبوك">f</a>
+                <a href="https://wa.me/?text=${encodeURIComponent(a.title + ' ' + pageUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#25D366] text-white" aria-label="واتساب">w</a>
+                <a href="https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(a.title)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#0088CC] text-white" aria-label="تيليجرام">t</a>
+                <button onclick="copyLink('${pageUrl}')" class="inline-flex items-center justify-center px-3 h-10 rounded-lg bg-slate-200 text-slate-700 text-xs font-bold">نسخ الرابط</button>
+              </div>
+            </div>
+            ${toc.length ? `
+              <details class="lg:hidden mb-8 bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+                <summary class="cursor-pointer px-4 py-3 font-bold text-slate-800">📑 فهرس المحتويات</summary>
+                <ol class="px-4 pb-4 pt-2 space-y-1 text-sm">${toc.map(t => `<li><a href="#${t.id}" class="toc block px-3 py-1.5 rounded text-slate-700">${ESC(t.text)}</a></li>`).join('')}</ol>
+              </details>` : ''}
+            <div class="prose-ar">${processedHTML}</div>
+          </article>
+          <aside class="lg:col-span-4 hidden lg:block no-print">
+            <div class="sticky top-24 space-y-6">
+              ${toc.length ? `<div class="bg-white rounded-2xl border border-slate-200 p-5">
+                <h3 class="font-black text-[#101B35] mb-3">📑 فهرس المحتويات</h3>
+                <ol class="toc space-y-1 text-sm">${toc.map(t => `<li><a href="#${t.id}" class="block px-3 py-1.5 rounded text-slate-700">${ESC(t.text)}</a></li>`).join('')}</ol>
+              </div>` : ''}
+              <div class="bg-gradient-to-br from-[#101B35] to-[#1E3A8A] rounded-2xl p-6 text-white">
+                <h3 class="font-black mb-2">المزيد من ${ESC(c.name)}</h3>
+                <a href="#/category/${c.slug}" class="inline-block mt-3 px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 rounded-lg text-sm font-bold">عرض التصنيف ←</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+        ${related.length ? `<section class="mt-16 pt-8 border-t border-slate-200 no-print">
+          <h2 class="text-2xl font-black text-[#101B35] mb-6">مقالات ذات صلة</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${related.map(articleCard).join('')}</div>
+        </section>` : ''}
+      </div>`;
+
+    window.copyLink = function(url) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+          const t = document.createElement('div');
+          t.textContent = '✅ تم نسخ الرابط';
+          t.style.cssText = 'position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:#101B35;color:#fff;padding:.75rem 1.5rem;border-radius:.75rem;z-index:9999;font-weight:700;';
+          document.body.appendChild(t);
+          setTimeout(() => t.remove(), 1800);
+        });
+      } else { prompt('انسخ الرابط:', url); }
+    };
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: ARTICLE SEARCH */
+  function renderSearch(app, q) {
+    const cats = getCategories();
+    const { query } = parseHash();
+    const activeCat = query.get('cat') || '';
+    const results = q ? searchArticles(q, activeCat) : [];
+    app.innerHTML = `
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2"><li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li><li aria-hidden="true">/</li><li class="text-slate-800 font-bold">البحث</li></ol>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl font-black text-[#101B35] mb-2">البحث في المقالات</h1>
+        <p class="text-slate-600 mb-8">للبحث في الموسيقى، <a href="#/music" class="text-purple-600 font-bold underline">اذهب لقسم الموسيقى</a>.</p>
+        <form id="searchForm" class="mb-6">
+          <div class="flex gap-2 flex-col sm:flex-row">
+            <div class="flex-1 relative">
+              <svg class="w-5 h-5 absolute top-1/2 -translate-y-1/2 right-4 text-slate-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+              <input type="search" name="q" value="${escAttr(q)}" placeholder="اكتب كلمة البحث..." class="w-full pr-12 pl-4 py-3.5 border border-slate-300 rounded-xl bg-white focus:outline-none focus:border-blue-500">
+            </div>
+            <button type="submit" class="px-6 py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">بحث</button>
+          </div>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <a href="#/search?q=${encodeURIComponent(q)}" class="px-3 py-1.5 rounded-full text-xs font-bold border ${!activeCat?'bg-blue-600 text-white border-blue-600':'bg-white text-slate-700 border-slate-200'}">الكل</a>
+            ${cats.map(c => `<a href="#/search?q=${encodeURIComponent(q)}&cat=${c.slug}" class="px-3 py-1.5 rounded-full text-xs font-bold border ${activeCat===c.slug?'bg-blue-600 text-white border-blue-600':'bg-white text-slate-700 border-slate-200'}">${c.icon} ${ESC(c.name)}</a>`).join('')}
+          </div>
+        </form>
+        <div id="searchResults">
+          ${!q ? `<div class="text-center py-16 text-slate-500"><div class="text-6xl mb-4">🔍</div><p class="text-lg font-bold">ابدأ بالبحث</p></div>`
+          : !results.length ? `<div class="text-center py-16 bg-white rounded-2xl border border-slate-200"><div class="text-6xl mb-4">📭</div><h3 class="text-xl font-black text-slate-800 mb-2">لا توجد نتائج لـ "${ESC(q)}"</h3><a href="#/articles" class="inline-block mt-4 px-5 py-2.5 bg-blue-600 text-white rounded-lg font-bold">جميع المقالات</a></div>`
+          : `<div class="mb-4 text-sm text-slate-600">وُجد <strong>${results.length}</strong> نتيجة.</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">${results.map(articleCard).join('')}</div>`}
+        </div>
+      </div>`;
+    document.getElementById('searchForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const nq = e.target.q.value.trim();
+      const catParam = activeCat ? `&cat=${activeCat}` : '';
+      go('/search?q=' + encodeURIComponent(nq) + catParam);
+    });
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: MUSIC HUB */
+  function renderMusicHub(app) {
+    const featured = getSongs().filter(s => s.featured).slice(0, 8);
+    const distinctArtists = [];
+    const seenA = new Set();
+    getSongs().forEach(s => {
+      if (s.artist && !seenA.has(s.artist)) {
+        seenA.add(s.artist);
+        distinctArtists.push({ name:s.artist, name_en:s.artist_en, cover:s.cover_url, count:getSongs().filter(x => x.artist === s.artist).length });
+      }
+    });
+    distinctArtists.sort((a,b) => b.count - a.count);
+    const topArtists = distinctArtists.slice(0, 8);
+    const topAlbums = remoteMusicAlbums.slice(0, 8);
+
+    app.innerHTML = `
+      <section class="relative overflow-hidden bg-gradient-to-br from-[#101B35] via-[#1E1B4B] to-[#4C1D95]">
+        <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 20% 20%,#38BDF8 0,transparent 40%),radial-gradient(circle at 80% 80%,#EC4899 0,transparent 40%);"></div>
+        <div class="relative max-w-7xl mx-auto px-4 py-16 lg:py-24">
+          <div class="max-w-3xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-pink-300 text-xs font-bold mb-6 backdrop-blur">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-400 animate-pulse"></span>
+              Music Hub — تنزيل الأغاني
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-4">🎵 استكشف الموسيقى</h1>
+            <p class="text-base sm:text-lg text-slate-300 mb-9 max-w-xl mx-auto">ابحث عن أغانيك المفضلة، استمع، وحمّل بترخيص قانوني.</p>
+            <div class="max-w-2xl mx-auto">${musicSearchBarHTML()}</div>
+          </div>
+        </div>
+      </section>
+
+      ${musicLoadError ? `
+        <div class="max-w-3xl mx-auto px-4 py-8 mt-8">
+          <div class="bg-amber-50 border border-amber-200 text-amber-900 rounded-xl p-4 text-sm">
+            ⚠️ تعذّر تحميل قسم الموسيقى من قاعدة البيانات. تأكد من تشغيل إعدادات Supabase وتوفر جداول (songs / artists / albums).
+            <button onclick="location.reload()" class="mr-2 px-3 py-1 bg-amber-600 text-white rounded font-bold">إعادة المحاولة</button>
+          </div>
+        </div>
+      ` : ''}
+
+      <section class="max-w-7xl mx-auto px-4 py-12">
+        <h2 class="text-2xl font-black text-[#101B35] mb-6">🎼 التصنيفات</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          ${MUSIC_CATS_LIST.map(c => `
+            <a href="#/music/category/${c.slug}" class="reveal group rounded-2xl overflow-hidden bg-gradient-to-br ${c.gradient} p-5 text-white shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all">
+              <div class="text-3xl mb-2">${c.icon}</div>
+              <div class="font-black">${ESC(c.name)}</div>
+              <div class="text-xs text-white/80 mt-1">→ استعرض</div>
+            </a>`).join('')}
+        </div>
+      </section>
+
+      ${featured.length ? `
+      <section class="max-w-7xl mx-auto px-4 py-8">
+        <h2 class="text-2xl font-black text-[#101B35] mb-6">⭐ أغاني مميزة</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">${featured.map(musicCard).join('')}</div>
+      </section>` : ''}
+
+      <section class="max-w-7xl mx-auto px-4 py-8">
+        <div class="flex items-end justify-between mb-6">
+          <h2 class="text-2xl font-black text-[#101B35]">🆕 أحدث الأغاني</h2>
+        </div>
+        <div id="musicHubGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          ${musicSkeleton(8)}
+        </div>
+        <div class="text-center mt-8">
+          <button id="musicLoadMore" class="hidden px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">تحميل المزيد</button>
+        </div>
+        <div id="musicHubEmpty" class="hidden text-center py-16">
+          <div class="text-7xl mb-4">🎵</div>
+          <h2 class="text-2xl font-black text-slate-800 mb-2">لا توجد أغاني منشورة بعد</h2>
+          <p class="text-slate-600">أضف أغاني من لوحة الإدارة وستظهر هنا.</p>
+        </div>
+      </section>
+
+      ${topArtists.length ? `
+      <section class="max-w-7xl mx-auto px-4 py-8">
+        <h2 class="text-2xl font-black text-[#101B35] mb-6">🎤 فنانون</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          ${topArtists.map(a => {
+            const meta = getSongArtistMeta(a.name);
+            const img = (meta && meta.image_url) || a.cover;
+            const initial = (a.name || '?').trim().charAt(0);
+            return `<a href="#/music/artist/${encodeURIComponent(a.name)}" class="reveal group flex items-center gap-3 bg-white rounded-2xl border border-slate-200 hover:border-purple-300 hover:shadow-lg p-3 transition">
+              <div class="w-14 h-14 rounded-full ${img?'song-cover':'bg-gradient-to-br from-purple-500 to-indigo-700 flex items-center justify-center text-white font-black text-xl'} shrink-0" style="${img?`background-image:url('${escAttr(img)}')`:''}">${!img?initial:''}</div>
+              <div class="min-w-0 flex-1">
+                <div class="font-bold text-[#101B35] line-clamp-1">${ESC(a.name)}</div>
+                <div class="text-xs text-slate-500">${numFmt(a.count)} أغنية</div>
+              </div>
+            </a>`;
+          }).join('')}
+        </div>
+      </section>` : ''}
+
+      ${topAlbums.length ? `
+      <section class="max-w-7xl mx-auto px-4 py-8">
+        <h2 class="text-2xl font-black text-[#101B35] mb-6">💿 ألبومات</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          ${topAlbums.map(alb => `
+            <a href="#/music/album/${encodeURIComponent(alb.slug || alb.id)}" class="reveal group bg-white rounded-2xl overflow-hidden border border-slate-200 hover:border-purple-300 hover:shadow-xl hover:-translate-y-1 transition-all">
+              <div class="aspect-square ${alb.cover_url?'song-cover':'bg-gradient-to-br from-indigo-500 to-purple-700 flex items-center justify-center text-5xl'}" style="${alb.cover_url?`background-image:url('${escAttr(alb.cover_url)}')`:''}">${!alb.cover_url?'💿':''}</div>
+              <div class="p-3">
+                <div class="font-bold text-[#101B35] line-clamp-1">${ESC(alb.title)}</div>
+                ${alb.release_date ? `<div class="text-xs text-slate-500 mt-1">${fmtDate(alb.release_date)}</div>` : ''}
+              </div>
+            </a>
+          `).join('')}
+        </div>
+      </section>` : ''}
+    `;
+
+    bindMusicSearchBar();
+
+    // Progressive load more
+    let page = 0;
+    const pageSize = 24;
+    const grid = document.getElementById('musicHubGrid');
+    const btnMore = document.getElementById('musicLoadMore');
+    const empty = document.getElementById('musicHubEmpty');
+    let loadedFirst = false;
+
+    async function loadPage() {
+      if (btnMore) btnMore.disabled = true, btnMore.textContent = 'جارٍ التحميل...';
+      try {
+        const res = await fetchSongsPage('', {}, page, pageSize);
+        if (page === 0) grid.innerHTML = '';
+        if (res.songs.length) {
+          grid.insertAdjacentHTML('beforeend', res.songs.map(musicCard).join(''));
+          if (res.hasMore) btnMore.classList.remove('hidden');
+          else btnMore.classList.add('hidden');
+        } else if (page === 0) {
+          grid.innerHTML = '';
+          if (empty) empty.classList.remove('hidden');
+        }
+        loadedFirst = true;
+      } catch (err) {
+        console.warn('[Music Hub load]', err);
+        if (page === 0) {
+          grid.innerHTML = `<div class="col-span-full text-center py-10 text-slate-600">تعذّر تحميل الأغاني. حاول تحديث الصفحة.</div>`;
+        }
+      } finally {
+        if (btnMore) { btnMore.disabled = false; btnMore.textContent = 'تحميل المزيد'; }
+        initReveal();
+      }
+    }
+
+    if (btnMore) btnMore.addEventListener('click', () => { page++; loadPage(); });
+    loadPage();
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: MUSIC SEARCH */
+  function renderMusicSearch(app, query) {
+    const q      = query.get('q') || '';
+    const cat    = query.get('cat') || '';
+    const era    = query.get('era') || '';
+    const artist = query.get('artist') || '';
+    const album  = query.get('album') || '';
+
+    const buildQ = (patch) => {
+      const params = new URLSearchParams();
+      const merged = { q, cat, era, artist, album, ...patch };
+      Object.entries(merged).forEach(([k,v]) => { if (v) params.set(k, v); });
+      const s = params.toString();
+      return '/music/search' + (s ? '?' + s : '');
+    };
+
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li>/</li>
+            <li><a href="#/music" class="hover:text-blue-600">الموسيقى</a></li>
+            <li>/</li>
+            <li class="text-slate-800 font-bold">بحث</li>
+          </ol>
+        </nav>
+        <h1 class="text-3xl font-black text-[#101B35] mb-4">🎵 البحث في الموسيقى</h1>
+        <div class="max-w-3xl mb-6">${musicSearchBarHTML(q)}</div>
+
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs font-bold text-slate-500 self-center">التصنيف:</span>
+          <a href="#${buildQ({cat:''})}" class="px-3 py-1.5 rounded-full text-xs font-bold ${!cat?'bg-blue-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-blue-300'}">الكل</a>
+          ${MUSIC_CATS_LIST.map(c => `<a href="#${buildQ({cat:c.slug})}" class="px-3 py-1.5 rounded-full text-xs font-bold ${cat===c.slug?'bg-blue-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-blue-300'}">${c.icon} ${ESC(c.name)}</a>`).join('')}
+        </div>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="text-xs font-bold text-slate-500 self-center">الحقبة:</span>
+          <a href="#${buildQ({era:''})}" class="px-3 py-1.5 rounded-full text-xs font-bold ${!era?'bg-purple-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-purple-300'}">الكل</a>
+          <a href="#${buildQ({era:'modern'})}" class="px-3 py-1.5 rounded-full text-xs font-bold ${era==='modern'?'bg-purple-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-purple-300'}">حديثة (2015+)</a>
+          <a href="#${buildQ({era:'classic'})}" class="px-3 py-1.5 rounded-full text-xs font-bold ${era==='classic'?'bg-purple-600 text-white':'bg-white border border-slate-200 text-slate-700 hover:border-purple-300'}">كلاسيكية (قبل 2015)</a>
+        </div>
+
+        <div id="musicResultsInfo" class="mb-4 text-sm text-slate-600 min-h-[1.5rem]"></div>
+        <div id="musicResultsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          ${musicSkeleton(8)}
+        </div>
+        <div class="text-center mt-8">
+          <button id="musicResultsMore" class="hidden px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">تحميل المزيد</button>
+        </div>
+      </div>`;
+
+    bindMusicSearchBar();
+
+    const grid = document.getElementById('musicResultsGrid');
+    const info = document.getElementById('musicResultsInfo');
+    const more = document.getElementById('musicResultsMore');
+    let page = 0;
+    const pageSize = 24;
+    const filters = { category: cat, era, artist, album };
+
+    async function loadResults() {
+      if (more) { more.disabled = true; more.textContent = 'جارٍ التحميل...'; }
+      try {
+        const res = await fetchSongsPage(q, filters, page, pageSize);
+        if (page === 0) {
+          grid.innerHTML = '';
+          info.innerHTML = (q || cat || era || artist || album)
+            ? `وُجد <strong class="text-slate-800">${numFmt(res.total)}</strong> نتيجة${q?` لـ «${ESC(q)}»`:''}.`
+            : '';
+        }
+        if (res.songs.length) {
+          grid.insertAdjacentHTML('beforeend', res.songs.map(musicCard).join(''));
+          if (res.hasMore) more.classList.remove('hidden');
+          else more.classList.add('hidden');
+        } else if (page === 0) {
+          grid.innerHTML = `
+            <div class="col-span-full text-center py-16 bg-white rounded-2xl border border-slate-200">
+              <div class="text-6xl mb-4">📭</div>
+              <h3 class="text-xl font-black text-slate-800 mb-2">لا توجد نتائج مطابقة</h3>
+              <p class="text-slate-500 mb-6">جرّب كلمات مختلفة أو ابحث بدون فلاتر.</p>
+              <div class="flex justify-center gap-3 flex-wrap">
+                <a href="#/music/search${q?'?q='+encodeURIComponent(q):''}" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 rounded-lg text-sm font-bold">مسح الفلاتر</a>
+                <a href="#/music" class="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-bold">Music Hub</a>
+              </div>
+            </div>`;
+          more.classList.add('hidden');
+        }
+        initReveal();
+      } catch (err) {
+        console.warn('[Music Search]', err);
+        if (page === 0) {
+          grid.innerHTML = `<div class="col-span-full text-center py-10 text-red-700 bg-red-50 border border-red-200 rounded-xl p-4">تعذّر تحميل النتائج. حاول تحديث الصفحة.</div>`;
+        }
+      } finally {
+        if (more) { more.disabled = false; more.textContent = 'تحميل المزيد'; }
+      }
+    }
+
+    if (more) more.addEventListener('click', () => { page++; loadResults(); });
+    loadResults();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: MUSIC CATEGORY */
+  function renderMusicCategory(app, catSlug) {
+    const c = musicCatOf(catSlug);
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li>/</li>
+            <li><a href="#/music" class="hover:text-blue-600">الموسيقى</a></li>
+            <li>/</li>
+            <li class="text-slate-800 font-bold">${ESC(c.name)}</li>
+          </ol>
+        </nav>
+        <div class="rounded-2xl bg-gradient-to-br ${c.gradient} p-8 text-white mb-8">
+          <div class="text-5xl mb-2">${c.icon}</div>
+          <h1 class="text-3xl font-black mb-2">${ESC(c.name)}</h1>
+          <p class="text-white/85" id="catCount">جارٍ التحميل...</p>
+        </div>
+        <div id="catGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">${musicSkeleton(8)}</div>
+        <div class="text-center mt-8"><button id="catMore" class="hidden px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">تحميل المزيد</button></div>
+      </div>`;
+
+    const grid = document.getElementById('catGrid');
+    const more = document.getElementById('catMore');
+    const countEl = document.getElementById('catCount');
+    let page = 0;
+    const pageSize = 24;
+
+    async function load() {
+      if (more) { more.disabled = true; more.textContent = 'جارٍ التحميل...'; }
+      try {
+        const res = await fetchSongsPage('', { category: catSlug }, page, pageSize);
+        if (page === 0) {
+          grid.innerHTML = '';
+          if (countEl) countEl.textContent = numFmt(res.total) + ' أغنية منشورة';
+        }
+        if (res.songs.length) {
+          grid.insertAdjacentHTML('beforeend', res.songs.map(musicCard).join(''));
+          if (res.hasMore) more.classList.remove('hidden');
+          else more.classList.add('hidden');
+        } else if (page === 0) {
+          grid.innerHTML = `<div class="col-span-full text-center py-16"><div class="text-6xl mb-4">📭</div><p class="text-slate-600">لا توجد أغاني في هذا التصنيف بعد.</p></div>`;
+        }
+        initReveal();
+      } catch (err) {
+        if (page === 0) grid.innerHTML = `<div class="col-span-full text-center py-10 text-red-700">تعذّر تحميل الأغاني.</div>`;
+      } finally {
+        if (more) { more.disabled = false; more.textContent = 'تحميل المزيد'; }
+      }
+    }
+    if (more) more.addEventListener('click', () => { page++; load(); });
+    load();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: MUSIC ARTIST */
+  function renderMusicArtist(app, artistName) {
+    const name = decodeURIComponent(artistName);
+    const meta = getSongArtistMeta(name);
+    const initial = (name||'?').trim().charAt(0);
+    const avatar = (meta && meta.image_url) ? meta.image_url : null;
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li>/</li>
+            <li><a href="#/music" class="hover:text-blue-600">الموسيقى</a></li>
+            <li>/</li>
+            <li class="text-slate-800 font-bold line-clamp-1">${ESC(name)}</li>
+          </ol>
+        </nav>
+        <div class="rounded-2xl bg-gradient-to-br from-indigo-600 to-purple-800 p-8 text-white mb-8 flex items-center gap-6 flex-wrap">
+          <div class="w-24 h-24 rounded-full ${avatar?'song-cover':'bg-white/20 flex items-center justify-center text-4xl font-black'}" style="${avatar?`background-image:url('${escAttr(avatar)}')`:''}">${!avatar?initial:''}</div>
+          <div class="flex-1 min-w-0">
+            <h1 class="text-3xl font-black mb-1">${ESC(name)}</h1>
+            ${meta && meta.bio ? `<p class="text-white/85 text-sm line-clamp-2">${ESC(meta.bio)}</p>` : ''}
+            <p class="text-white/70 text-sm mt-2" id="artistCount">جارٍ التحميل...</p>
+          </div>
+        </div>
+        <div id="artistGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">${musicSkeleton(8)}</div>
+        <div class="text-center mt-8"><button id="artistMore" class="hidden px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">تحميل المزيد</button></div>
+      </div>`;
+
+    const grid = document.getElementById('artistGrid');
+    const more = document.getElementById('artistMore');
+    const countEl = document.getElementById('artistCount');
+    let page = 0;
+    const pageSize = 24;
+
+    async function load() {
+      if (more) { more.disabled = true; more.textContent = 'جارٍ التحميل...'; }
+      try {
+        const res = await fetchSongsPage('', { artist: name }, page, pageSize);
+        if (page === 0) {
+          grid.innerHTML = '';
+          if (countEl) countEl.textContent = numFmt(res.total) + ' أغنية';
+        }
+        if (res.songs.length) {
+          grid.insertAdjacentHTML('beforeend', res.songs.map(musicCard).join(''));
+          if (res.hasMore) more.classList.remove('hidden');
+          else more.classList.add('hidden');
+        } else if (page === 0) {
+          grid.innerHTML = `<div class="col-span-full text-center py-16 text-slate-600">لا توجد أغاني لهذا الفنان.</div>`;
+        }
+        initReveal();
+      } catch (err) {
+        if (page === 0) grid.innerHTML = `<div class="col-span-full text-center py-10 text-red-700">تعذّر تحميل الأغاني.</div>`;
+      } finally {
+        if (more) { more.disabled = false; more.textContent = 'تحميل المزيد'; }
+      }
+    }
+    if (more) more.addEventListener('click', () => { page++; load(); });
+    load();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: MUSIC ALBUM */
+  async function renderMusicAlbum(app, albumSlug) {
+    const alb = remoteMusicAlbums.find(a => (a.slug || a.id) === albumSlug);
+    if (!alb) return renderNotFound(app);
+    app.innerHTML = `<div class="max-w-7xl mx-auto px-4 py-16 text-center"><div class="spinner mx-auto"></div><p class="mt-4 text-slate-500">جارٍ تحميل الألبوم…</p></div>`;
+    let songs = [];
+    try {
+      let from = 0, keepGoing = true;
+      while (keepGoing) {
+        const { data, error } = await db.from('songs').select('*').eq('status','published').eq('album_id',alb.id).order('views',{ascending:false,nullsFirst:false}).range(from,from+99);
+        if (error) throw error;
+        const batch = data || []; songs.push(...batch); keepGoing = batch.length === 100; from += batch.length;
+      }
+      if (!songs.length && alb.title) {
+        const { data, error } = await db.from('songs').select('*').eq('status','published').ilike('album',alb.title).order('views',{ascending:false,nullsFirst:false});
+        if (error) throw error; songs = data || [];
+      }
+    } catch (err) {
+      console.warn('[Album songs]', err);
+      app.innerHTML = `<div class="max-w-3xl mx-auto px-4 py-16 text-center text-red-700">تعذّر تحميل أغاني الألبوم حاليًا. حاول مرة أخرى لاحقًا.</div>`;
+      return;
+    }
+    const artistName = alb.artist_id ? (remoteMusicArtists.find(a=>a.id===alb.artist_id)||{}).name || '' : '';
+    app.innerHTML = `
+      <div class="max-w-7xl mx-auto px-4 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li>/</li>
+            <li><a href="#/music" class="hover:text-blue-600">الموسيقى</a></li>
+            <li>/</li>
+            <li class="text-slate-800 font-bold line-clamp-1">${ESC(alb.title)}</li>
+          </ol>
+        </nav>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+          <div class="aspect-square rounded-2xl overflow-hidden ${alb.cover_url?'song-cover':'bg-gradient-to-br from-indigo-500 to-purple-700 flex items-center justify-center text-8xl'}" style="${alb.cover_url?`background-image:url('${escAttr(alb.cover_url)}')`:''}">${!alb.cover_url?'💿':''}</div>
+          <div class="md:col-span-2">
+            <div class="text-xs font-black uppercase tracking-widest text-purple-600 mb-2">ألبوم</div>
+            <h1 class="text-3xl sm:text-4xl font-black text-[#101B35] mb-2">${ESC(alb.title)}</h1>
+            ${artistName ? `<p class="text-lg text-slate-700 mb-2">🎤 <a href="#/music/artist/${encodeURIComponent(artistName)}" class="hover:text-purple-600">${ESC(artistName)}</a></p>` : ''}
+            ${alb.release_date ? `<p class="text-sm text-slate-500 mb-2">📅 ${fmtDate(alb.release_date)}</p>` : ''}
+            ${alb.description ? `<p class="text-slate-700 leading-relaxed mt-4">${ESC(alb.description)}</p>` : ''}
+            <p class="text-sm text-slate-500 mt-4">${numFmt(songs.length)} أغنية</p>
+          </div>
+        </div>
+        ${songs.length ? `<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">${songs.map(musicCard).join('')}</div>`
+          : `<div class="text-center py-16 text-slate-600"><div class="text-6xl mb-4">📭</div>لا توجد أغاني مرتبطة بهذا الألبوم.</div>`}
+      </div>`;
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: SONG PAGE */
+  async function renderSongPage(app, slug) {
+    app.innerHTML = `<div class="max-w-5xl mx-auto px-4 py-16"><div class="text-center"><div class="spinner mx-auto"></div></div></div>`;
+    let song = null;
+    try { song = await fetchSongBySlug(slug); } catch(_) {}
+    if (!song) return renderNotFound(app);
+
+    document.title = (song.seo_title || song.title) + ' | دليل مصر موسيقى';
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', song.seo_description || song.description || '');
+
+    const c = musicCatOf(song.category);
+    const pageUrl = location.origin + location.pathname + '#/song/' + encodeURIComponent(song.slug);
+    const cover = song.cover_url
+      ? `<img src="${escAttr(song.cover_url)}" alt="${escAttr(song.title)}" class="w-full h-full object-cover rounded-2xl shadow-2xl" loading="lazy">`
+      : `<div class="w-full h-full rounded-2xl bg-gradient-to-br ${c.gradient} flex items-center justify-center text-8xl">${c.icon}</div>`;
+
+    const ytId = youtubeId(song.listen_url);
+    const audioDirect = isAudioUrl(song.listen_url);
+
+    const related = getSongs().filter(s => s.slug !== song.slug && (s.artist === song.artist || s.category === song.category)).slice(0, 4);
+
+    app.innerHTML = `
+      <div class="max-w-5xl mx-auto px-4 py-10">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li>
+            <li>/</li>
+            <li><a href="#/music" class="hover:text-blue-600">الموسيقى</a></li>
+            <li>/</li>
+            <li><a href="#/music/category/${c.slug}" class="hover:text-blue-600">${ESC(c.name)}</a></li>
+            <li>/</li>
+            <li class="text-slate-800 font-bold line-clamp-1">${ESC(song.title)}</li>
+          </ol>
+        </nav>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 items-start mb-10">
+          <div class="md:col-span-2 aspect-square">${cover}</div>
+          <div class="md:col-span-3">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold mb-3" style="background:${c.color}1A;color:${c.color}">${c.icon} ${ESC(c.name)}</span>
+            <h1 class="text-3xl sm:text-4xl font-black text-[#101B35] leading-tight mb-3">${ESC(song.title)}</h1>
+            ${song.title_en ? `<p class="text-sm text-slate-500 mb-1" dir="ltr">${ESC(song.title_en)}</p>` : ''}
+            <p class="text-lg text-slate-700 mb-1">🎤 <a href="#/music/artist/${encodeURIComponent(song.artist)}" class="hover:text-purple-600">${ESC(song.artist)}</a></p>
+            ${song.album ? `<p class="text-sm text-slate-500 mb-1">💿 ${ESC(song.album)}</p>` : ''}
+            ${song.release_date ? `<p class="text-sm text-slate-500 mb-1">📅 ${fmtDate(song.release_date)}</p>` : ''}
+            ${song.genre ? `<p class="text-sm text-slate-500 mb-1">🎼 ${ESC(song.genre)}</p>` : ''}
+            <p class="text-sm text-slate-500 mb-4">👁 ${numFmt(song.views)} مشاهدة</p>
+
+            ${song.description ? `<p class="text-slate-700 leading-relaxed mb-6">${ESC(song.description)}</p>` : ''}
+
+            <div class="flex flex-wrap gap-3 mb-6">
+              ${song.listen_url
+                ? `<a href="${escAttr(safeUrl(song.listen_url))}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl">▶️ استمع</a>`
+                : ''}
+              ${song.download_url && song.download_licensed === true
+                ? `<a href="#/download/${encodeURIComponent(song.slug)}" class="inline-flex items-center gap-2 px-5 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl">⬇️ تنزيل (مرخّص)</a>`
+                : `<span class="inline-flex items-center gap-2 px-5 py-3 bg-slate-100 text-slate-500 font-bold rounded-xl cursor-not-allowed" title="لا يوجد ترخيص تنزيل">⬇️ غير متاح للتنزيل</span>`}
+            </div>
+
+            <div class="flex items-center gap-3 flex-wrap pt-4 border-t border-slate-200">
+              <span class="text-sm font-bold text-slate-700">شارك:</span>
+              <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-[#1877F2] text-white flex items-center justify-center" aria-label="فيسبوك">f</a>
+              <a href="https://wa.me/?text=${encodeURIComponent(song.title+' - '+song.artist+' '+pageUrl)}" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-[#25D366] text-white flex items-center justify-center" aria-label="واتساب">w</a>
+              <a href="https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(song.title)}" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-[#0088CC] text-white flex items-center justify-center" aria-label="تيليجرام">t</a>
+              <button onclick="(function(){navigator.clipboard&&navigator.clipboard.writeText('${pageUrl}');})()" class="px-3 py-2 rounded-lg bg-slate-200 text-slate-700 text-sm font-bold">نسخ الرابط</button>
+            </div>
+          </div>
+        </div>
+
+        ${ytId ? `
+          <div class="mb-10 rounded-2xl overflow-hidden border border-slate-200">
+            <div class="relative" style="aspect-ratio:16/9;">
+              <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/${escAttr(ytId)}" title="${escAttr(song.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+        ` : audioDirect ? `
+          <div class="mb-10 bg-white rounded-2xl border border-slate-200 p-4">
+            <audio controls class="w-full" preload="none" src="${escAttr(safeUrl(song.listen_url))}">متصفحك لا يدعم مشغل الصوت.</audio>
+          </div>
+        ` : ''}
+
+        ${related.length ? `
+          <section class="mt-16 pt-8 border-t border-slate-200">
+            <h2 class="text-2xl font-black text-[#101B35] mb-6">أغاني مشابهة</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">${related.map(musicCard).join('')}</div>
+          </section>` : ''}
+      </div>`;
+    initReveal();
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: DOWNLOAD GATE */
+  async function renderDownloadGate(app, slug) {
+    app.innerHTML = `<div class="max-w-2xl mx-auto px-4 py-16"><div class="text-center"><div class="spinner mx-auto"></div></div></div>`;
+    let song = null;
+    try { song = await fetchSongBySlug(slug); } catch(_) {}
+    if (!song) return renderNotFound(app);
+
+    if (!song.download_url || song.download_licensed !== true) {
+      app.innerHTML = `<div class="max-w-2xl mx-auto px-4 py-16 text-center">
+        <div class="text-6xl mb-4">🔒</div>
+        <h1 class="text-2xl font-black text-slate-800 mb-2">التنزيل غير متاح</h1>
+        <p class="text-slate-600 mb-6">هذه الأغنية متاحة للاستماع فقط — لا يوجد ترخيص تنزيل.</p>
+        <a href="#/song/${encodeURIComponent(song.slug)}" class="px-5 py-2.5 bg-blue-600 text-white rounded-xl font-bold">العودة لصفحة الأغنية</a>
+      </div>`;
+      return;
+    }
+
+    // Read gate settings from music_settings only.
+    // Default: disabled (per project spec). If loading failed → treat as disabled.
+    const gate = getDownloadGateSettings();
+    const c = musicCatOf(song.category);
+    const dl = safeUrl(song.download_url);
+
+    if (!gate.enabled) {
+      // Gate disabled by default: direct licensed link, no countdown
+      app.innerHTML = `
+        <div class="max-w-2xl mx-auto px-4 py-12">
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
+            <div class="p-8 text-center bg-gradient-to-br ${c.gradient} text-white">
+              <div class="text-6xl mb-3">🎵</div>
+              <h1 class="text-2xl font-black mb-1">${ESC(song.title)}</h1>
+              <p class="text-white/90">${ESC(song.artist)}</p>
+            </div>
+            <div class="p-8 text-center">
+              <p class="text-slate-700 mb-6">هذا الرابط رسمي ومرخّص للتنزيل.</p>
+              <a href="${escAttr(dl)}" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-8 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg rounded-xl">
+                 ⬇️ تنزيل مرخّص
+               </a>
+              <p class="text-xs text-slate-500 mt-4">احترم حقوق الملكية الفكرية.</p>
+              <a href="#/song/${encodeURIComponent(song.slug)}" class="mt-8 block text-sm text-slate-500 hover:text-slate-700">← العودة لصفحة الأغنية</a>
+            </div>
+          </div>
+        </div>`;
+      return;
+    }
+
+    // Gate enabled: countdown from music_settings
+    const wait = gate.wait_seconds;
+    app.innerHTML = `
+      <div class="max-w-2xl mx-auto px-4 py-12">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
+          <div class="p-8 text-center bg-gradient-to-br ${c.gradient} text-white">
+            <div class="text-6xl mb-3">🎵</div>
+            <h1 class="text-2xl font-black mb-1">${ESC(song.title)}</h1>
+            <p class="text-white/90">${ESC(song.artist)}</p>
+          </div>
+          <div class="p-8 text-center">
+            <p id="gateWaitMsg" class="text-slate-700 mb-6">رابط التنزيل المرخّص سيظهر بعد <strong>${wait} ثانية</strong>.</p>
+            ${gate.ads_enabled ? renderAdSlot('download_gate') : ''}
+            <div id="gateCountdownWrap" class="flex items-center justify-center mb-6">
+              <div class="relative w-32 h-32">
+                <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="44" stroke="#E2E8F0" stroke-width="8" fill="none"/>
+                  <circle id="gateCircle" cx="50" cy="50" r="44" stroke="#2563EB" stroke-width="8" fill="none"
+                          stroke-dasharray="276.46" stroke-dashoffset="0" stroke-linecap="round"
+                          style="transition:stroke-dashoffset 1s linear;"/>
+                </svg>
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <span id="gateCountdown" class="text-4xl font-black text-blue-600">${wait}</span>
+                </div>
+              </div>
+            </div>
+            <div id="gateReady" class="hidden">
+              <a href="${escAttr(dl)}" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-8 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg rounded-xl shadow-lg">
+                 ⬇️ انتقل إلى التنزيل
+               </a>
+              <p class="text-xs text-slate-500 mt-4">رابط رسمي مرخّص — احترم حقوق الملكية الفكرية.</p>
+            </div>
+            <a href="#/song/${encodeURIComponent(song.slug)}" class="mt-8 block text-sm text-slate-500 hover:text-slate-700">← العودة لصفحة الأغنية</a>
+          </div>
+        </div>
+      </div>`;
+
+    const circle = document.getElementById('gateCircle');
+    const num = document.getElementById('gateCountdown');
+    const wrap = document.getElementById('gateCountdownWrap');
+    const ready = document.getElementById('gateReady');
+    const msg = document.getElementById('gateWaitMsg');
+    const C = 276.46;
+    let remaining = wait;
+    const iv = setInterval(() => {
+      remaining--;
+      if (remaining <= 0) {
+        clearInterval(iv);
+        if (msg) msg.remove();
+        if (wrap) wrap.remove();
+        if (ready) ready.classList.remove('hidden');
+        return;
+      }
+      if (num) num.textContent = remaining;
+      if (circle) circle.style.strokeDashoffset = C * (1 - remaining/wait);
+    }, 1000);
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: STATIC PAGES */
+  function renderStatic(app, page) {
+    const managed = remotePages.find(p => p.slug === page && p.content && p.content.trim());
+    if (managed) {
+      document.title = managed.title + ' | دليل مصر';
+      app.innerHTML = `<div class="max-w-4xl mx-auto px-4 sm:px-6 py-12"><div class="bg-white rounded-2xl border border-slate-200 p-6 md:p-10"><h1 class="text-3xl font-black text-[#101B35] mb-8">${ESC(managed.title)}</h1><div class="prose-ar">${managed.content}</div></div></div>`;
+      return;
+    }
+    const content = {
+      about: { title:'من نحن', body:`
+        <h2>رسالتنا</h2>
+        <p>دليل مصر منصة معلوماتية عربية تهدف إلى تقديم محتوى واضح ومنظّم في مجالات الوظائف والتعليم والتكنولوجيا والخدمات الحكومية والاقتصاد، إضافة إلى مكتبة موسيقية بروابط رسمية مرخّصة.</p>
+        <h2>مبادئنا</h2>
+        <ul>
+          <li><strong>الدقة:</strong> لا ننشر معلومات حساسة دون التحقق من المصادر الرسمية.</li>
+          <li><strong>احترام حقوق الملكية:</strong> لا نستضيف ملفات موسيقية محمية. روابط الاستماع والتنزيل تشير إلى المصادر الرسمية.</li>
+          <li><strong>الشفافية:</strong> نوضح تاريخ النشر والتحديث لكل مقال.</li>
+        </ul>
+        <h2>تواصل</h2>
+        <p>لأي استفسار: <a href="#/contact">صفحة التواصل</a></p>
+      `},
+      contact: { title:'اتصل بنا', body:`
+        <p class="text-lg">لديك سؤال أو ملاحظة؟ يسعدنا تواصلك.</p>
+        <div class="my-8 bg-amber-50 border border-amber-200 rounded-xl p-5">
+          <p class="text-sm text-amber-900 leading-relaxed"><strong>⚠️ تنبيه:</strong> النموذج أدناه نموذج عرض فقط. لا يرسل بيانات حتى يتم ربط خدمة بريد خارجية.</p>
+        </div>
+        <form id="contactForm" class="space-y-4 max-w-xl">
+          <div><label class="field-label">الاسم</label><input required class="field-input" type="text" name="name"></div>
+          <div><label class="field-label">البريد الإلكتروني</label><input required class="field-input" type="email" name="email"></div>
+          <div><label class="field-label">الموضوع</label><input required class="field-input" type="text" name="subject"></div>
+          <div><label class="field-label">الرسالة</label><textarea required class="field-input" name="message" rows="5"></textarea></div>
+          <button type="submit" class="btn btn-primary w-full">إرسال</button>
+          <div id="contactMsg"></div>
+        </form>
+      `},
+      privacy: { title:'سياسة الخصوصية', body:`
+        <p>نحن في دليل مصر نحترم خصوصيتك.</p>
+        <h2>المعلومات التي نجمعها</h2>
+        <ul>
+          <li><strong>بيانات Supabase:</strong> تُدار المقالات والأغاني عبر قاعدة بيانات Supabase.</li>
+          <li><strong>تحليلات:</strong> لا نستخدم حاليًا خدمة تحليلات خارجية.</li>
+          <li><strong>إعلانات:</strong> معطّلة افتراضيًا. عند التفعيل سيُحدَّث هذا القسم.</li>
+        </ul>
+        <h2>حقوقك</h2>
+        <p>يمكنك مسح البيانات المحلية من إعدادات متصفحك.</p>
+      `},
+      terms: { title:'شروط الاستخدام', body:`
+        <p>باستخدامك الموقع فإنك توافق على الشروط التالية.</p>
+        <h2>طبيعة المحتوى</h2>
+        <ul>
+          <li>المحتوى إرشادي وليس استشارة قانونية أو مالية.</li>
+          <li>تحقق من المصادر الرسمية قبل الاعتماد على أي معلومة.</li>
+        </ul>
+        <h2>الموسيقى</h2>
+        <ul>
+          <li>لا نستضيف ملفات موسيقية محمية. كل روابط الاستماع والتنزيل تشير إلى مصادر رسمية مرخّصة.</li>
+          <li>عند رؤية رابط لا يعمل أو يخالف الحقوق، يرجى <a href="#/contact">إبلاغنا</a>.</li>
+        </ul>
+        <h2>الملكية الفكرية</h2>
+        <p>جميع المقالات محمية. لا يجوز نسخها دون إذن.</p>
+      `}
+    }[page];
+    if (!content) return renderNotFound(app);
+    app.innerHTML = `
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <nav aria-label="breadcrumb" class="text-sm text-slate-500 mb-6">
+          <ol class="flex items-center gap-2"><li><a href="#/" class="hover:text-blue-600">الرئيسية</a></li><li aria-hidden="true">/</li><li class="text-slate-800 font-bold">${ESC(content.title)}</li></ol>
+        </nav>
+        <h1 class="text-4xl font-black text-[#101B35] mb-8">${ESC(content.title)}</h1>
+        <div class="prose-ar">${content.body}</div>
+      </div>`;
+    const form = document.getElementById('contactForm');
+    if (form) form.addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('contactMsg').innerHTML = `<div class="mt-4 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-4 py-3">⚠️ نموذج عرض — لا يُرسل بيانات.</div>`;
+    });
+  }
+
+  /* ═══════════════════════════════════════════
+     VIEW: NOT FOUND */
+  function renderNotFound(app) {
+    document.title = 'الصفحة غير موجودة | دليل مصر';
+    app.innerHTML = `<div class="max-w-2xl mx-auto px-4 py-24 text-center">
+      <div class="text-8xl mb-6">🔍</div>
+      <h1 class="text-4xl font-black text-[#101B35] mb-3">404 — الصفحة غير موجودة</h1>
+      <p class="text-slate-600 mb-8">قد يكون الرابط غير صحيح أو أن الصفحة تم نقلها.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#/" class="btn btn-primary">الصفحة الرئيسية</a>
+        <a href="#/articles" class="btn btn-secondary">تصفح المقالات</a>
+        <a href="#/music" class="btn btn-secondary">🎵 الموسيقى</a>
+      </div>
+    </div>`;
+  }
+
+  /* ═══════════════════════════════════════════
+     INIT */
+  async function init() {
+    const app = document.getElementById('app');
+    renderLoadingOrError(app, null);
+    try {
+      await loadArticleData();
+      contentError = null;
+    } catch (error) {
+      console.error('[Masr Guide - Articles]', error);
+      contentError = error;
+      renderHeader();
+      renderFooter();
+      renderLoadingOrError(app, error);
+      return;
+    }
+    // Load music separately; failures do not break the rest of the site.
+    await loadMusicData();
+
+    renderHeader();
+    renderFooter();
+    route();
+    initProgress();
+    window.addEventListener('hashchange', () => {
+      renderHeader();
+      route();
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+
+})();
+</script>
+</body>
+</html>
